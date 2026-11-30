@@ -122,9 +122,9 @@ I strongly prefer Slovak-speaking group
     the "Active participation" slide, which list the members of the group
 	who have actively participated (students who are not on this list
 	will receive zero points).
-  - Oral presentations will take place either during the last lecture,
-    or during the exam session (TBA).
-  - Presenter and presentation duration: TBA
+  - Oral presentations will take place **during the last lecture**.
+  - Presenter: Presenter will be chosen randomly.
+  - Presentation duration: 12 minutes for presentation + 4 minutes for discussion 
 
 {% if false %}
   - A single presenter from each group will be selected at random at the beginning of the presentation. Ergo, each member of the group must know everything. Use your interdisciplinary group to learn the material. 
