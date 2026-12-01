@@ -291,3 +291,9 @@ L: lecture (everybody), TI: tutorial for computer science/informatics students, 
 %} 
 
 #### TB: Project preliminary reports
+
+Proposed dates:<br>
+Preliminary report presentation Dec 17 tutorial slot 17:20
+or January 11, January 12 afternoon.<br>
+Project deadline Friday January 22 22:00.<br>
+Project meetings week of January 25.
