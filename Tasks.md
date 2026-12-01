@@ -97,11 +97,11 @@ All assignments should be submitted to Moodle as a pdf (or as directed in the as
   <tr>
     <td style="background:#f0f0f0"><b>Journal club presentation</b></td>
     <td></td>
-    <td>TBA</td>
+    <td>Submit Dec. 16 22:00,<br>Present Dec. 17</td>
   </tr>
   <tr>
     <td colspan="3">
-      {% if false %}
+      {% if true %}
       <a href="./Journal_club.html#presentation">Instructions</a>,
       <a href="https://moodle.uniba.sk/mod/assign/view.php?id=40960">Moodle</a> (1x per group)
       {% endif %}

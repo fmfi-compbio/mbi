@@ -290,4 +290,4 @@ L: lecture (everybody), TI: tutorial for computer science/informatics students, 
 %} {% include notes.html file="ci-ilp-en" name="notes" show=0 dot=0
 %} 
 
-#### TB: Project consultations
+#### TB: Project preliminary reports
