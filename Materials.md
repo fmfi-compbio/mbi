@@ -236,8 +236,8 @@ L: lecture (everybody), TI: tutorial for computer science/informatics students, 
 
 #### L: RNA, secondary structure, Nussinov algorithm, stochastic context-free grammars, RNA family profiles
 
-{% include pdf.html file="p-rna" name="pdf" show=0 dot=1
-%} {% include youtube.html id="_Hh03Khsr9k" name="video" show=0 dot=1
+{% include pdf.html file="p-rna" name="pdf" show=1 dot=1
+%} {% include youtube.html id="_Hh03Khsr9k" name="video" show=1 dot=1
 %} {% if false %} DEKM chapter 10, ZB chapter 11.9 {% endif %}
 
 #### TI: Examples of biological databases, HMM topology, introduction to context-free grammars
