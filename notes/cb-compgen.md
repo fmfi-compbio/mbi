@@ -38,7 +38,7 @@ title: "Cvičenia pre biológov: Komparatívna genomika"
     sú najviac konzervované
       - Ak chceme zistiť, koľko percent genómu tieto úseky pokrývajú,
         ideme na modrej lište do časti `Tools`-\>`Table browser`, zvolíme
-        group `Comparative genomics`, track UCSC 100 vertebrates`, table `100 Vert. El`, ako `region` zvolíme `genome` (v celom genóme) a stlačíme tlačidlo
+        group `Comparative genomics`, track `UCSC 100 vertebrates`, table `100 Vert. El`, ako `region` zvolíme `genome` (v celom genóme) a stlačíme tlačidlo
         `Summary/statistics`, dostaneme niečo takéto:
 
 <TABLE border=1>

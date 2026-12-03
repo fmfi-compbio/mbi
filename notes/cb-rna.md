@@ -16,7 +16,7 @@ ATATAGTCGGCATTGGCAATTTTTGACAGTCTCTACGGAGA
 
   - Skúste ju nájsť v ľudskom genome nástrojom BLAT v [UCSC genome
     browseri](https://genome-euro.ucsc.edu)
-  - Pozrite si tracky GENCODE genes, conservation, RepeatMasker v jej okolí
+  - Pozrite si tracky GENCODE genes, UCSC 100 Vertebrates, RepeatMasker v jej okolí
   - Vo verzii [hg19](https://genome-euro.ucsc.edu/cgi-bin/hgTracks?db=hg19&position=chr12%3A120729224%2D120730131) (kam sa viete z inej verzie dostať cez horné menu
     `View`-\>`In Other Genomes`, vyhľadať hg19) je track `CSHL Sm RNA-seq` (sekcia `Expression`) ktorý obsahuje
     RNASeq krátkych RNA z rôznych častí buniek. Môžete si zapnúť v jeho
