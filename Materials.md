@@ -250,10 +250,9 @@ L: lecture (everybody), TI: tutorial for computer science/informatics students, 
 #### TB: Proteins, RNA structure, sequence motifs
 
 {% include notes.html file="cb-prot" name="notes proteins" show=1 dot=1
-%} {% include notes.html file="cb-rna" name="notes rna" show=1 dot=1
+%} {% include notes.html file="cb-rna" name="notes RNA" show=1 dot=1
 %} {% include notes.html file="cb-motifs" name="notes motifs" show=1 dot=1
 %} {% include notes.html file="cb-compgen" name="notes comp. genomics" show=1 dot=0
-%} {% include notes.html file="cb-popgen" name="notes pop. genomics" show=1 dot=1
 %}
 
 <a name="W12"></a>
@@ -275,6 +274,7 @@ L: lecture (everybody), TI: tutorial for computer science/informatics students, 
 <!-- summary, kratky popgen, command-line -->
 {% include pdf.html file="cb-summary" name="pdf1" show=0 dot=1
 %} {% include pdf.html file="cb-graphs" name="pdf2" show=0 dot=1
+%} {% include notes.html file="cb-popgen" name="notes pop. genomics" show=0 dot=1
 %} {% include notes.html file="cb-linux" name="notes linux" show=0 dot=0
 %} 
 

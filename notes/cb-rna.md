@@ -17,13 +17,13 @@ ATATAGTCGGCATTGGCAATTTTTGACAGTCTCTACGGAGA
   - Skúste ju nájsť v ľudskom genome nástrojom BLAT v [UCSC genome
     browseri](https://genome-euro.ucsc.edu)
   - Pozrite si tracky GENCODE genes, conservation, RepeatMasker v jej okolí
-  - Vo verzii hg19 (kam sa viete z inej verzie dostať cez horné menu
-    `View`-\>`In Other Genomes`) je track "CSHL Sm RNA-seq" ktorý obsahuje
-    RNASeq krátkych RNA z rôznych častí buniek, zapnite si v jeho
+  - Vo verzii [hg19](https://genome-euro.ucsc.edu/cgi-bin/hgTracks?db=hg19&position=chr12%3A120729224%2D120730131) (kam sa viete z inej verzie dostať cez horné menu
+    `View`-\>`In Other Genomes`, vyhľadať hg19) je track `CSHL Sm RNA-seq` (sekcia `Expression`) ktorý obsahuje
+    RNASeq krátkych RNA z rôznych častí buniek. Môžete si zapnúť v jeho
     nastaveniach aj zobrazenie RNA z jadra (nucleus)
   - Zadajte sekvenciu na [RNAfold serveri](http://rna.tbi.univie.ac.at/cgi-bin/RNAWebSuite/RNAfold.cgi)
-  - Ak výpočet dlho trvá, pozrite si [výsledok](http://rna.tbi.univie.ac.at//cgi-bin/RNAWebSuite/RNAfold.cgi?PAGE=3&ID=Y1IkN39dt7)
-  - Podobá sa na štruktúru zobrazenú v Rfame? v čom sa líši?
+  - Ak výpočet dlho trvá, pozrite si [výsledok](https://rna.tbi.univie.ac.at//cgi-bin/RNAWebSuite/RNAfold.cgi?PAGE=3&ID=qi4vDedBKJ)
+  - Podobá sa na štruktúru zobrazenú v [Rfame](https://rfam.org/family/RF00015#tab-secondary-structure)? V čom sa líši?
 
   - RNA dizajn: môžete sa skúsiť zahrať na stránke <https://www.eternagame.org/web/>
 

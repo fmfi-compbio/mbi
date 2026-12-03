@@ -18,17 +18,15 @@ title: "Cvičenia pre biológov: Komparatívna genomika"
     dve formy zostrihu, jedna z nich sa považuje za nekódujúcu, pretína
     sa aj s necharakterizovanou nekódujúcou RNA na opačnom vlákne.
       - Track RefSeq a jeho subtrack RefSeq Curated treba zapnúť na pack.
-  - Nižšie vidíte track H3K27Ac Mark (Often Found Near Regulatory
-    Elements) on 7 cell lines from ENCODE. Kde bola táto histónová
-    modifikácia v okolí génu detegovaná?
-  - Všimnite si aj track ENCODE Candidate Cis-Regulatory Elements.
-    Všimnite si jeho súvis s H3K27Ac trackom. Čo znamenajú farby v
-    tomto tracku?
+  - Vidíte aj track `H3K27ac signal marking active enhancers and promoters`.
+    Kde bola táto histónová modifikácia v okolí génu detegovaná?
+  - Všimnite si aj track `ENCODE4 Registry of candidate Cis-Regulatory
+    Elements `. Čo znamenajú farby v tomto tracku?  Má nejaký
+    súvis s H3K27Ac trackom?
 
 
-  - Všimnime si track Vertebrate Multiz Alignment & Conservation (100
-    Species)
-      - v spodnej časti tracku vidíme zarovnania s rôznymi inými
+  - Všimnime si track `UCSC 100 Vertebrates`
+      - vidíme zarovnania s rôznymi inými
         genómami
       - v nastaveniach tracku zapnite Element Conservation (phastCons)
         na full a Conserved Elements na dense
@@ -39,10 +37,9 @@ title: "Cvičenia pre biológov: Komparatívna genomika"
   - Konkrétne časť Conserved elements zobrazuje konkrétne úseky, ktoré
     sú najviac konzervované
       - Ak chceme zistiť, koľko percent genómu tieto úseky pokrývajú,
-        ideme na modrej lište do časti Tools-\>Table browser, zvolíme
-        group Comparative genomics, track Conservation, table 100 Vert.
-        El, region zvolíme genome (v celom genóme) a stlačíme tlačidlo
-        Summary/statistics, dostaneme niečo takéto:
+        ideme na modrej lište do časti `Tools`-\>`Table browser`, zvolíme
+        group `Comparative genomics`, track UCSC 100 vertebrates`, table `100 Vert. El`, ako `region` zvolíme `genome` (v celom genóme) a stlačíme tlačidlo
+        `Summary/statistics`, dostaneme niečo takéto:
 
 <TABLE border=1>
 <TR><TD>item count</TD><TD ALIGN=RIGHT>10,350,729</TD>
@@ -57,20 +54,18 @@ title: "Cvičenia pre biológov: Komparatívna genomika"
 <TR><TD>biggest score</TD><TD ALIGN=RIGHT>1,000</TD></TR>
 </TABLE>
 
-  -   - Ak by nás zaujímali iba veľmi dlhé "conserved elements", v Table
-        browser stlačíme tlačidlo Filter a na ďalšej obrazovke do
-        políčka Free-form query dáme **chromEnd-chromStart\>=1500**
-      - Potom môžeme skúsiť Summary/Statistics alebo výstup typu
-        Hyperlinks to genome browser a Get output - dostaneme zoznam
-        týchto elementov a každý si môžeme jedným klikom pozrieť v
-        browseri, napr. takéto
-          - [lod=24051 at
-            chr1:50201403-50203312](https://genome-euro.ucsc.edu/cgi-bin/hgTracks?db=hg38&position=chr1:50201403-50203312)
-          - [lod=1899 at
-            chr1:55663689-55667047](https://genome-euro.ucsc.edu/cgi-bin/hgTracks?db=hg38&position=chr1:55663689-55667047)
-            atď
-
-
+  - Ak by nás zaujímali iba veľmi dlhé "conserved elements", v Table
+    browser stlačíme tlačidlo `Filter` a na ďalšej obrazovke do
+    políčka Free-form query dáme `chromEnd - chromStart >= 1500`
+  - Potom môžeme skúsiť `Summary/Statistics` alebo výstup typu
+    `Hyperlinks to genome browser` a `Get output`
+  - Dostaneme zoznam týchto elementov a každý si môžeme jedným klikom pozrieť v
+    browseri, napr. takéto
+      - [lod=24051 at
+        chr1:50201403-50203312](https://genome-euro.ucsc.edu/cgi-bin/hgTracks?db=hg38&position=chr1:50201403-50203312)
+      - [lod=1899 at
+        chr1:55663689-55667047](https://genome-euro.ucsc.edu/cgi-bin/hgTracks?db=hg38&position=chr1:55663689-55667047)
+	
   - Pozrime si teraz ten istý gén CLCA4 v staršej verzii genómu [hg18](https://genome-euro.ucsc.edu/cgi-bin/hgTracks?db=hg18&position=chr1%3A86776929-86827444)
       - V časti Genes and Gene Prediction Tracks zapnite track Pos Sel
         Genes, ktorý obsahuje gény s **pozitívnym výberom** (červenou,
@@ -92,7 +87,7 @@ napríklad tieto dva (v súčasnosti Selecton asi nefunguje):
       - [výsledky](https://compbio.fmph.uniba.sk/vyuka/mbi-data/cb07/clca4-selecton.html)
         a
         [ich pokračovanie](https://compbio.fmph.uniba.sk/vyuka/mbi-data/cb07/clca4-omega.txt)
-        (metóda ale odporúča aspoň 10 homologov)
+        (metóda ale odporúča aspoň 10 homológov)
   - Nástroj HyPhy
       - [výber metódy](https://hyphy.org/getting-started/#characterizing-selective-pressures)
       - niektoré HyPhy nástroje sa nachádzajú v Galaxy

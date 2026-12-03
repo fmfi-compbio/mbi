@@ -22,8 +22,7 @@ title: "Cvičenia pre biológov: Hľadanie motívov"
 
   - Yeast genome database SGD obsahuje pomerne podrobne stránky pre
     jednotlivé transkripčné faktory
-  - Pozrime si stránku pre transkripčný faktor [GAL4](https://www.yeastgenome.org/locus/S000006169/regulation)
-  - A tiež stránku pre jeho [väzobný motív](http://yetfasco.ccbr.utoronto.ca/MotViewLong.php?PME_sys_qf2=1510)
+  - Pozrime si stránku pre transkripčný faktor [GAL4](https://www.yeastgenome.org/locus/S000006169/regulation)<!-- - A tiež stránku pre jeho [väzobný motív](http://yetfasco.ccbr.utoronto.ca/MotViewLong.php?PME_sys_qf2=1510) -->
   - Môžeme si nájsť gén GAL4 aj v databáze [JASPAR](https://jaspar.elixir.no/)
     
 
