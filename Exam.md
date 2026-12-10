@@ -109,6 +109,19 @@ zarovnania
     List all found seeds.
   - Consider minimizers with k=5 and s=3 (i.e consider a sliding window of 3 5-mers). K-mers are compared by simple lexicographical ordering, no hash vaue is computed. Which k-mers will be minimizers in sequence AGTGGCTGCCAGGCTGG ?
 
+### Burrows-Wheeler Transform
+
+**Main concepts in English and Slovak**
+
+BWT, LF-Mapping, backward search, FM-Index (C/Occ), backward extension in the FM-Index.
+
+BWT, LF-mapovanie, spätné vyhľadávanie, FM-index (C/Occ), spätné rozširovanie vo FM-indexe.
+
+**Simple questions for the exam**
+
+  - Given `BWT(S)=ipssm$pissii`, reconstruct the original string `S`.
+
+  - Given `BWT(S)=ipssm$pissii`, how many occurrences of the substring `ssi` are there in the original string? Explain how you computed the number using the backward search algoritm.
 
 ### Gene finding
 
