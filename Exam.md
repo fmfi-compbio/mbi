@@ -84,9 +84,11 @@ zarovnania
     +3, mismatch -1, gap -2. Reconstruct also the optimal alignments
     found by the dynamic programming algorithms.
 
-    For the subproblem comparing TACG with CAGG explain how the value
-    in the matrix was derived (which options were considered, what
-    they represent and what were their scores).
+    For the subproblem comparing TACG with CAGG explain how its
+    solution was derived.  Which element of the matrix this subproblem
+    corresponds to?  Which cases were considered in the recurrence for
+    this subproblem?  What do these cases correspond to and what are
+    their scores?
 
   - Compute the score of the alignment shown below using the scoring
     matrix shown below, gap opening penalty -5, gap extension penalty -2
@@ -115,13 +117,13 @@ zarovnania
 
 BWT, LF-Mapping, backward search, FM-Index (C/Occ), backward extension in the FM-Index.
 
-BWT, LF-mapovanie, spätné vyhľadávanie, FM-index (C/Occ), spätné rozširovanie vo FM-indexe.
+BWT, LF-mapovanie, spätné vyhľadávanie, FM-index (C/Occ), spätné rozširovanie v FM-indexe.
 
 **Simple questions for the exam**
 
   - Given `BWT(S)=ipssm$pissii`, reconstruct the original string `S`.
 
-  - Given `BWT(S)=ipssm$pissii`, how many occurrences of the substring `ssi` are there in the original string? Explain how you computed the number using the backward search algoritm.
+  - Given `BWT(S)=ipssm$pissii`, how many occurrences of the substring `ssi` are there in the original string? Show how you computed the number using the backward search algoritm.
 
 ### Gene finding
 
@@ -348,9 +350,12 @@ celočíselného lineárneho programovania na riešenie ťažkých problémov
     without pseudoknots with the highest number of paired bases in RNA
     sequence GAACUAUCUGA (we allow only complementary bases A-U, C-G).
     List which pairs of positions are paired in the secondary
-    structure found by the algorithm. Explain how the value for substring
-    GAACUAUCUG was derived: what were the considered possibilities and
-    what were their scores.
+    structure found by the algorithm.
+
+    Explain how the value for substring GAACUAUCUG was derived. Which
+    element of the matrix this subproblem corresponds to?  Which cases
+    were considered in the recurrence for this subproblem?  What do
+    these cases correspond to and what are their scores?
 
 ```
                     1 1
@@ -382,9 +387,11 @@ A                     0
     using a grammar shown below so that paired bases are always generated
     in the same step of the derivation.
       - Grammar 1:
-        S-\>aSu\|uSa\|cSg\|gSc\|aS\|cS\|gS\|uS\|Sa\|Sc\|Sg\|Su\|SS\|epsilon
-      - Grammar 2: S-\>aSu\|uSa\|cSg\|gSc\|TS\|ST\|SS\|epsilon;
-        T-\>aT\|cT\|gT\|tT\|epsilon
+        $S\to aSu\|uSa\|cSg\|gSc\|aS\|cS\|gS\|uS\|Sa\|Sc\|Sg\|Su\|SS\|\epsilon$
+      - Grammar 2: $S \to aSu\|uSa\|cSg\|gSc\|TS\|ST\|SS\|\epsilon$;
+        $T\to aT\|cT\|gT\|tT\|\epsilon$
+      - Grammar 3: $S\to aS\|cS\|gS\|uS\|aSuS\|uSaS\|cSgS\|gScS\|\epsilon$
+	
 
 ### Population genetics
 
@@ -392,12 +399,12 @@ A                     0
 
 Polymorphism, SNP, allele, homozygote, heterozygote, recombination,
 allele frequency as a Markov chain, random genetic drift, linkage
-disequilibrium, association mapping, LD block, subpopulation.
+disequilibrium, association mapping, subpopulation.
 
 Polymorfizmus, SNP, alela, homozygot, heterozygot, rekombinácia,
 frekvencia polymorfizmu ako markovovský reťazec, náhodný genetický
 drift, väzbová nerovnováha (linkage disequilibrium), mapovanie
-asociácií, LD blok, subpopulácia.
+asociácií, subpopulácia.
 
 **Simple questions for the exam**
 
