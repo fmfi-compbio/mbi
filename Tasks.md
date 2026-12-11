@@ -130,7 +130,7 @@ All assignments should be submitted to Moodle as a pdf (or as directed in the as
   <tr>
     <td style="background:#f0f0f0"><b>Project for biologists, preliminary report presentation</b></td>
     <td></td>
-    <td>{% if true %}Jan. 11,12, 2027 (sign up in AIS){% endif %}
+    <td>{% if true %}Jan. 11+12, 2027 (sign up in AIS){% endif %}
     {% if false %}End of semester or January, TBA{% endif %}</td>
   </tr>
   <tr>
@@ -142,11 +142,11 @@ All assignments should be submitted to Moodle as a pdf (or as directed in the as
     <td style="background:#f0f0f0"><b>Project for biologists, final project</b></td>
     <td></td>
 	<td>{% if false %}January, TBA{% endif %}
-    {% if true %}<td>Jan. 22, 2027 22:00</td> {% endif %}</td>
+    {% if true %}Jan. 22, 2027 22:00</td> {% endif %}</td>
   </tr>
   <tr>
         {% if true %}
-    <td colspan="3"><a href="https://fmfi-compbio.github.io/mbi/Project.html#final-report">Instructions</a><, <a href="https://moodle.uniba.sk/mod/assign/view.php?id=101339">Moodle</a><br>Individual meetings in the week of January 25, see AIS</td>
+    <td colspan="3"><a href="https://fmfi-compbio.github.io/mbi/Project.html#final-report">Instructions</a>, <a href="https://moodle.uniba.sk/mod/assign/view.php?id=101339">Moodle</a><br>Individual meetings in the week of January 25, see AIS</td>
         {% endif %}
   </tr>
 </table>
